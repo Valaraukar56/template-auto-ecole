@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drive Academy — Auto-école moderne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="#" class="nav__logo">
+      <span class="nav__logo-mark">▸</span>
+      Drive<em>Academy</em>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#formations">Formations</a></li>
+      <li><a href="#tarifs">Tarifs</a></li>
+      <li><a href="#equipe">L'équipe</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#inscription" class="nav__cta">S'inscrire</a></li>
+    </ul>
+    <button class="nav__burger" aria-label="Menu"><span></span><span></span></button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <div class="hero__badge-top">
+        <span class="pulse"></span>
+        Note Google : 4,9/5 — 340 avis
+      </div>
+      <h1 class="hero__title">
+        Ton <em>permis</em>,<br />
+        sans <em>galère</em>.
+      </h1>
+      <p class="hero__desc">
+        Auto-école nouvelle génération à Lyon. Code en ligne, moniteurs pédagogues,
+        voitures récentes et planning flexible. On s'occupe de tout — toi, tu conduis.
+      </p>
+      <div class="hero__actions">
+        <a href="#inscription" class="btn btn--primary">
+          Commencer maintenant
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#tarifs" class="btn btn--ghost">Voir les tarifs</a>
+      </div>
+
+      <div class="hero__trust">
+        <div class="avatars">
+          <div class="avatar" style="background:#f4a261"></div>
+          <div class="avatar" style="background:#2a9d8f"></div>
+          <div class="avatar" style="background:#e76f51"></div>
+          <div class="avatar" style="background:#264653"></div>
+        </div>
+        <div class="hero__trust-text">
+          <strong>+1 200 permis obtenus</strong>
+          <span>depuis 2015</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carte flottante principale -->
+    <div class="hero__card hero__card--main">
+      <div class="hero__card-head">
+        <span class="tag tag--live">EN DIRECT</span>
+        <span class="tag">Code</span>
+      </div>
+      <div class="hero__card-body">
+        <div class="progress">
+          <div class="progress__circle">
+            <svg viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="44" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="8"/>
+              <circle cx="50" cy="50" r="44" fill="none" stroke="#d6ff3b" stroke-width="8" stroke-linecap="round" stroke-dasharray="276" stroke-dashoffset="55" transform="rotate(-90 50 50)"/>
+            </svg>
+            <span>80%</span>
+          </div>
+          <div>
+            <strong>Thème 3 : La route</strong>
+            <p>32 questions sur 40 réussies</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carte flottante secondaire -->
+    <div class="hero__card hero__card--mini">
+      <div class="mini-stat">
+        <strong>93%</strong>
+        <span>taux de réussite<br />à l'examen pratique</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS / CONFIANCE -->
+  <section class="logos">
+    <p>Agréé par</p>
+    <div class="logos__row">
+      <span>Préfecture du Rhône</span>
+      <span>·</span>
+      <span>Label Qualité</span>
+      <span>·</span>
+      <span>École Conduite Française</span>
+      <span>·</span>
+      <span>CPF</span>
+      <span>·</span>
+      <span>Permis à 1€/jour</span>
+    </div>
+  </section>
+
+  <!-- FORMATIONS -->
+  <section class="formations" id="formations">
+    <div class="section-head">
+      <span class="section-tag">Nos formations</span>
+      <h2 class="section-title">
+        Une formule <em>pour chaque</em> profil.
+      </h2>
+      <p class="section-sub">Du débutant complet au conducteur qui veut reprendre confiance, on adapte le rythme et la méthode.</p>
+    </div>
+
+    <div class="formations__grid">
+      <article class="form-card form-card--big">
+        <div class="form-card__top">
+          <span class="form-card__num">01</span>
+          <h3>Permis B classique</h3>
+          <p>La formule complète : 20h de conduite minimum, code illimité en ligne, livret pédagogique et suivi personnalisé.</p>
+        </div>
+        <ul class="form-card__list">
+          <li>✓ 20h de leçons en boîte manuelle</li>
+          <li>✓ Code en ligne illimité</li>
+          <li>✓ Présentation aux examens</li>
+          <li>✓ Bilan de compétences hebdomadaire</li>
+        </ul>
+        <div class="form-card__cta">
+          <div class="price">
+            <span>à partir de</span>
+            <strong>1 190€</strong>
+          </div>
+          <a href="#inscription" class="btn btn--primary btn--small">Je m'inscris</a>
+        </div>
+      </article>
+
+      <article class="form-card">
+        <span class="form-card__num">02</span>
+        <h3>Conduite accompagnée (AAC)</h3>
+        <p>Dès 15 ans. La formation la plus sûre pour les jeunes, avec un taux de réussite record.</p>
+        <div class="form-card__footer">
+          <strong>1 290€</strong>
+          <a href="#inscription">En savoir plus →</a>
+        </div>
+      </article>
+
+      <article class="form-card form-card--accent">
+        <span class="form-card__num">03</span>
+        <h3>Permis boîte auto</h3>
+        <p>Formation accélérée, uniquement sur véhicules automatiques. Idéal ville.</p>
+        <div class="form-card__footer">
+          <strong>990€</strong>
+          <a href="#inscription">En savoir plus →</a>
+        </div>
+      </article>
+
+      <article class="form-card">
+        <span class="form-card__num">04</span>
+        <h3>Stage code intensif</h3>
+        <p>5 jours en présentiel avec moniteur. Examen code en fin de stage garanti.</p>
+        <div class="form-card__footer">
+          <strong>290€</strong>
+          <a href="#inscription">En savoir plus →</a>
+        </div>
+      </article>
+
+      <article class="form-card">
+        <span class="form-card__num">05</span>
+        <h3>Perfectionnement</h3>
+        <p>Tu as le permis mais tu veux reprendre confiance ? On est là pour ça.</p>
+        <div class="form-card__footer">
+          <strong>45€/h</strong>
+          <a href="#inscription">En savoir plus →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MÉTHODE -->
+  <section class="method">
+    <div class="method__header">
+      <span class="section-tag">Notre méthode</span>
+      <h2 class="section-title">Quatre étapes, <em>zéro stress</em>.</h2>
+    </div>
+    <div class="method__steps">
+      <div class="step">
+        <span class="step__num">1</span>
+        <div>
+          <strong>Inscription en 5 min</strong>
+          <p>Dossier en ligne, accès au code immédiat. On s'occupe des démarches ANTS pour toi.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step__num">2</span>
+        <div>
+          <strong>Code quand tu veux</strong>
+          <p>Appli mobile, questions officielles 2025, suivi de progression. Entraîne-toi à ton rythme.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step__num">3</span>
+        <div>
+          <strong>Leçons sur-mesure</strong>
+          <p>Réservation en ligne 7j/7, moniteur dédié, véhicule boîte manuelle ou auto.</p>
+        </div>
+      </div>
+      <div class="step">
+        <span class="step__num">4</span>
+        <div>
+          <strong>Examen et après</strong>
+          <p>On te présente quand tu es prêt(e). 93% de réussite à la première tentative.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TARIFS -->
+  <section class="pricing" id="tarifs">
+    <div class="section-head section-head--center">
+      <span class="section-tag">Tarifs transparents</span>
+      <h2 class="section-title">Pas de frais <em>cachés</em>. Jamais.</h2>
+      <p class="section-sub">Tous nos forfaits incluent la présentation aux examens, le livret, et le suivi pédagogique complet.</p>
+    </div>
+
+    <div class="pricing__grid">
+      <article class="price-card">
+        <h3>Essentiel</h3>
+        <p class="price-card__sub">Pour débuter sereinement</p>
+        <div class="price-card__price">
+          <strong>990<span>€</span></strong>
+          <span class="price-card__old">1 150€</span>
+        </div>
+        <ul>
+          <li>✓ 20h de conduite</li>
+          <li>✓ Code en ligne 6 mois</li>
+          <li>✓ 1 présentation examen</li>
+          <li>✗ Heures supplémentaires à 45€</li>
+          <li>✗ Pas de simulateur</li>
+        </ul>
+        <a href="#inscription" class="btn btn--ghost btn--full">Choisir Essentiel</a>
+      </article>
+
+      <article class="price-card price-card--featured">
+        <span class="badge">Le plus choisi</span>
+        <h3>Confort</h3>
+        <p class="price-card__sub">Le meilleur rapport qualité/prix</p>
+        <div class="price-card__price">
+          <strong>1 390<span>€</span></strong>
+          <span class="price-card__old">1 590€</span>
+        </div>
+        <ul>
+          <li>✓ 25h de conduite</li>
+          <li>✓ Code illimité 12 mois</li>
+          <li>✓ 2 présentations examen</li>
+          <li>✓ 2h simulateur offertes</li>
+          <li>✓ Bilan mensuel avec moniteur</li>
+        </ul>
+        <a href="#inscription" class="btn btn--primary btn--full">Choisir Confort</a>
+      </article>
+
+      <article class="price-card">
+        <h3>Zen</h3>
+        <p class="price-card__sub">Maximum de tranquillité</p>
+        <div class="price-card__price">
+          <strong>1 790<span>€</span></strong>
+          <span class="price-card__old">1 990€</span>
+        </div>
+        <ul>
+          <li>✓ 30h de conduite garanties</li>
+          <li>✓ Code illimité à vie</li>
+          <li>✓ Examens illimités</li>
+          <li>✓ 5h simulateur</li>
+          <li>✓ Accompagnement VIP</li>
+        </ul>
+        <a href="#inscription" class="btn btn--ghost btn--full">Choisir Zen</a>
+      </article>
+    </div>
+
+    <div class="pricing__note">
+      💳 Paiement en 3 ou 10 fois sans frais · Permis à 1€/jour éligible · CPF accepté
+    </div>
+  </section>
+
+  <!-- ÉQUIPE -->
+  <section class="team" id="equipe">
+    <div class="team__header">
+      <span class="section-tag">L'équipe</span>
+      <h2 class="section-title">Des moniteurs <em>qui expliquent</em>,<br />pas qui crient.</h2>
+    </div>
+    <div class="team__grid">
+      <article class="member">
+        <div class="member__photo" style="background: linear-gradient(135deg, #264653, #2a9d8f);"></div>
+        <div class="member__info">
+          <h3>Marc Dubreuil</h3>
+          <span>Moniteur · 15 ans d'expérience</span>
+          <p>Spécialité : conduite en ville, appréhension.</p>
+        </div>
+      </article>
+      <article class="member">
+        <div class="member__photo" style="background: linear-gradient(135deg, #e76f51, #f4a261);"></div>
+        <div class="member__info">
+          <h3>Laïla Benhadj</h3>
+          <span>Monitrice · 8 ans d'expérience</span>
+          <p>Spécialité : jeunes conducteurs, conduite accompagnée.</p>
+        </div>
+      </article>
+      <article class="member">
+        <div class="member__photo" style="background: linear-gradient(135deg, #6a4c93, #1982c4);"></div>
+        <div class="member__info">
+          <h3>Thomas Vidal</h3>
+          <span>Moniteur · 10 ans d'expérience</span>
+          <p>Spécialité : boîte auto, perfectionnement.</p>
+        </div>
+      </article>
+      <article class="member">
+        <div class="member__photo" style="background: linear-gradient(135deg, #f77f00, #d62828);"></div>
+        <div class="member__info">
+          <h3>Sophie Renard</h3>
+          <span>Enseignante code · 6 ans</span>
+          <p>Spécialité : stages intensifs, préparation examen.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- TÉMOIGNAGES -->
+  <section class="testimonials">
+    <div class="testimonials__header">
+      <span class="section-tag">Ils ont eu leur permis ici</span>
+      <h2 class="section-title">Plus de 1 200 élèves,<br /><em>une seule promesse</em>.</h2>
+    </div>
+    <div class="testimonials__grid">
+      <article class="testi">
+        <div class="testi__stars">★★★★★</div>
+        <p>"Après deux échecs ailleurs, j'ai eu mon permis du premier coup ici. Marc a compris en 2 leçons ce qui me bloquait."</p>
+        <footer>
+          <div class="testi__avatar" style="background:#f4a261"></div>
+          <div>
+            <strong>Léa M., 22 ans</strong>
+            <span>Permis obtenu en mars 2025</span>
+          </div>
+        </footer>
+      </article>
+      <article class="testi">
+        <div class="testi__stars">★★★★★</div>
+        <p>"Planning ultra flexible, je pouvais prendre des leçons le samedi. Voitures récentes, moniteurs au top. Recommandé à mes 3 sœurs."</p>
+        <footer>
+          <div class="testi__avatar" style="background:#2a9d8f"></div>
+          <div>
+            <strong>Yanis B., 18 ans</strong>
+            <span>Conduite accompagnée</span>
+          </div>
+        </footer>
+      </article>
+      <article class="testi">
+        <div class="testi__stars">★★★★★</div>
+        <p>"J'avais 45 ans et peur de conduire. Laïla a été d'une patience incroyable. Aujourd'hui je roule tous les jours."</p>
+        <footer>
+          <div class="testi__avatar" style="background:#e76f51"></div>
+          <div>
+            <strong>Karine D., 45 ans</strong>
+            <span>Perfectionnement</span>
+          </div>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="faq__header">
+      <span class="section-tag">Questions fréquentes</span>
+      <h2 class="section-title">Tout ce qu'on nous <em>demande</em>.</h2>
+    </div>
+    <div class="faq__list">
+      <details class="faq-item" open>
+        <summary>Combien de temps pour avoir le permis ?</summary>
+        <p>En moyenne 3 à 4 mois pour le permis B classique chez nous, contre 6 à 8 mois en auto-école traditionnelle. Tout dépend de ta disponibilité et de ton rythme d'apprentissage.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Puis-je utiliser mon CPF ?</summary>
+        <p>Oui, la quasi-totalité de nos formations sont éligibles au CPF. On t'accompagne dans le montage du dossier, c'est gratuit et ça prend 15 minutes.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Que se passe-t-il si j'échoue à l'examen ?</summary>
+        <p>Selon ta formule, tu as 1 à 2 présentations incluses. Au-delà, chaque présentation est à 60€. Mais 93% de nos élèves réussissent du premier coup.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Les heures supplémentaires coûtent combien ?</summary>
+        <p>45€ l'heure en boîte manuelle, 48€ en boîte auto. Aucune obligation, tu prends ce dont tu as besoin.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Faut-il venir à l'auto-école pour le code ?</summary>
+        <p>Non ! Notre plateforme en ligne est accessible 24/7 sur mobile et ordinateur. Tu peux aussi venir en salle pour les stages intensifs si tu préfères.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Puis-je changer de moniteur ?</summary>
+        <p>Bien sûr. Le feeling compte énormément pour apprendre à conduire. Un simple email et on te propose quelqu'un d'autre, sans frais.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA / INSCRIPTION -->
+  <section class="cta" id="inscription">
+    <div class="cta__inner">
+      <div class="cta__left">
+        <span class="section-tag">Prêt(e) ?</span>
+        <h2 class="section-title">Ton permis <em>commence ici</em>.</h2>
+        <p>Inscription en ligne en 5 minutes. Tu reçois tes accès code par email immédiatement, et on te rappelle sous 24h pour planifier ta première leçon.</p>
+        <div class="cta__reinsurance">
+          <div><strong>5 min</strong><span>pour s'inscrire</span></div>
+          <div><strong>0€</strong><span>de frais de dossier</span></div>
+          <div><strong>24h</strong><span>pour être rappelé(e)</span></div>
+        </div>
+      </div>
+      <form class="cta__form">
+        <h3>Commencer maintenant</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" placeholder="Léa" required />
+          </div>
+          <div class="form-group">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" placeholder="Martin" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="lea@email.fr" required />
+        </div>
+        <div class="form-group">
+          <label for="tel">Téléphone</label>
+          <input type="tel" id="tel" placeholder="06 XX XX XX XX" required />
+        </div>
+        <div class="form-group">
+          <label for="formule">Formule souhaitée</label>
+          <select id="formule">
+            <option>Essentiel — 990€</option>
+            <option>Confort — 1 390€</option>
+            <option>Zen — 1 790€</option>
+            <option>Je ne sais pas encore</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full btn--big">
+          Je commence ma formation
+        </button>
+        <p class="cta__legal">En cliquant, tu acceptes d'être recontacté(e). Aucun engagement.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__logo"><span>▸</span> Drive<em>Academy</em></p>
+        <p>L'auto-école nouvelle génération.<br />Agrément E 15 069 0001 0.</p>
+        <div class="footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">Google</a>
+        </div>
+      </div>
+      <nav class="footer__nav">
+        <strong>Formations</strong>
+        <a href="#">Permis B</a>
+        <a href="#">Conduite accompagnée</a>
+        <a href="#">Boîte auto</a>
+        <a href="#">Stage code</a>
+      </nav>
+      <nav class="footer__nav">
+        <strong>Infos</strong>
+        <a href="#">Tarifs</a>
+        <a href="#">CPF</a>
+        <a href="#">Permis à 1€/jour</a>
+        <a href="#">FAQ</a>
+      </nav>
+      <nav class="footer__nav">
+        <strong>Contact</strong>
+        <a href="#">22 rue de la République, Lyon</a>
+        <a href="#">04 78 XX XX XX</a>
+        <a href="#">contact@driveacademy.fr</a>
+        <a href="#">Lun–Sam : 8h–20h</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Drive Academy — SIRET 123 456 789 00012</p>
+      <p>Mentions légales · CGV · Politique de confidentialité</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
