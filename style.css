@@ -1130,3 +1130,25 @@ body {
 .legal__block a { color: var(--accent); }
 .legal__block strong { color: var(--text); }
 @media (max-width: 640px) { .demo-banner { font-size: 0.7rem; } }
+
+/* ---------- Menu mobile ---------- */
+.nav__burger:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.nav__burger span { transition: transform var(--transition); }
+.nav--open .nav__burger span:first-child { transform: translateY(7px) rotate(45deg); }
+.nav--open .nav__burger span:last-child { transform: translateY(-7px) rotate(-45deg); }
+@media (max-width: 640px) {
+  .nav--open { flex-wrap: wrap; border-radius: var(--radius-l); background: rgb(21,24,15); }
+  .nav--open .nav__links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    flex-basis: 100%;
+    order: 3;
+    margin-top: 0.85rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .nav--open .nav__links a:not(.nav__cta) { display: block; padding: 0.8rem 0.25rem; font-size: 1rem; }
+  .nav--open .nav__links a.nav__cta { display: block; text-align: center; margin: 0.75rem 0 0.35rem; }
+}

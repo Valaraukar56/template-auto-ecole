@@ -54,3 +54,23 @@ document.querySelectorAll('.faq-item').forEach(item => {
     }
   });
 });
+
+// Menu mobile : ouverture/fermeture du burger (clic, lien, Echap, clic en dehors)
+const navBurger = document.querySelector('.nav__burger');
+const navRoot = document.querySelector('.nav');
+if (navBurger && navRoot) {
+  const isOpen = () => navRoot.classList.contains('nav--open');
+  const setOpen = (open) => {
+    navRoot.classList.toggle('nav--open', open);
+    navBurger.setAttribute('aria-expanded', String(open));
+    navBurger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  };
+  navBurger.addEventListener('click', () => setOpen(!isOpen()));
+  navRoot.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && isOpen()) { setOpen(false); navBurger.focus(); }
+  });
+  document.addEventListener('click', (e) => {
+    if (isOpen() && !navRoot.contains(e.target)) setOpen(false);
+  });
+}
