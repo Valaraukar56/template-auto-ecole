@@ -3,13 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Drive Academy — Auto-école moderne</title>
+  <meta name="description" content="Drive Academy, auto-école nouvelle génération à Vannes : permis B, conduite accompagnée, boîte auto, code en ligne et planning flexible. Inscription en 5 minutes." />
+  <title>Drive Academy - Auto-école à Vannes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+  <!-- BANDEAU DEMO -->
+  <div class="demo-banner">Site de démonstration : les noms, avis et chiffres sont fictifs.</div>
 
   <!-- NAV -->
   <nav class="nav">
@@ -33,15 +37,15 @@
     <div class="hero__content">
       <div class="hero__badge-top">
         <span class="pulse"></span>
-        Note Google : 4,9/5 — 340 avis
+        Note Google : 4,9/5, 340 avis
       </div>
       <h1 class="hero__title">
         Ton <em>permis</em>,<br />
         sans <em>galère</em>.
       </h1>
       <p class="hero__desc">
-        Auto-école nouvelle génération à Lyon. Code en ligne, moniteurs pédagogues,
-        voitures récentes et planning flexible. On s'occupe de tout — toi, tu conduis.
+        Auto-école nouvelle génération à Vannes. Code en ligne, moniteurs pédagogues,
+        voitures récentes et planning flexible. On s'occupe de tout : toi, tu conduis.
       </p>
       <div class="hero__actions">
         <a href="#inscription" class="btn btn--primary">
@@ -101,15 +105,11 @@
   <section class="logos">
     <p>Agréé par</p>
     <div class="logos__row">
-      <span>Préfecture du Rhône</span>
+      <span>Préfecture du Morbihan</span>
       <span>·</span>
-      <span>Label Qualité</span>
+      <span>Label qualité des écoles de conduite</span>
       <span>·</span>
-      <span>École Conduite Française</span>
-      <span>·</span>
-      <span>CPF</span>
-      <span>·</span>
-      <span>Permis à 1€/jour</span>
+      <span>Qualiopi</span>
     </div>
   </section>
 
@@ -128,18 +128,18 @@
         <div class="form-card__top">
           <span class="form-card__num">01</span>
           <h3>Permis B classique</h3>
-          <p>La formule complète : 20h de conduite minimum, code illimité en ligne, livret pédagogique et suivi personnalisé.</p>
+          <p>La formule complète : 20h de conduite minimum, code en ligne, livret pédagogique et suivi personnalisé.</p>
         </div>
         <ul class="form-card__list">
           <li>✓ 20h de leçons en boîte manuelle</li>
-          <li>✓ Code en ligne illimité</li>
+          <li>✓ Code en ligne</li>
           <li>✓ Présentation aux examens</li>
           <li>✓ Bilan de compétences hebdomadaire</li>
         </ul>
         <div class="form-card__cta">
           <div class="price">
             <span>à partir de</span>
-            <strong>1 190€</strong>
+            <strong>990€</strong>
           </div>
           <a href="#inscription" class="btn btn--primary btn--small">Je m'inscris</a>
         </div>
@@ -424,39 +424,44 @@
           <div><strong>24h</strong><span>pour être rappelé(e)</span></div>
         </div>
       </div>
-      <form class="cta__form">
+      <form class="cta__form" action="https://formspree.io/f/FORMSPREE_ID" method="POST">
         <h3>Commencer maintenant</h3>
         <div class="form-row">
           <div class="form-group">
             <label for="prenom">Prénom</label>
-            <input type="text" id="prenom" placeholder="Léa" required />
+            <input type="text" id="prenom" name="prenom" placeholder="Léa" required />
           </div>
           <div class="form-group">
             <label for="nom">Nom</label>
-            <input type="text" id="nom" placeholder="Martin" required />
+            <input type="text" id="nom" name="nom" placeholder="Martin" required />
           </div>
         </div>
         <div class="form-group">
           <label for="email">Email</label>
-          <input type="email" id="email" placeholder="lea@email.fr" required />
+          <input type="email" id="email" name="email" placeholder="lea@email.fr" required />
         </div>
         <div class="form-group">
           <label for="tel">Téléphone</label>
-          <input type="tel" id="tel" placeholder="06 XX XX XX XX" required />
+          <input type="tel" id="tel" name="telephone" placeholder="06 XX XX XX XX" required />
         </div>
         <div class="form-group">
           <label for="formule">Formule souhaitée</label>
-          <select id="formule">
-            <option>Essentiel — 990€</option>
-            <option>Confort — 1 390€</option>
-            <option>Zen — 1 790€</option>
+          <select id="formule" name="formule">
+            <option>Essentiel - 990€</option>
+            <option>Confort - 1 390€</option>
+            <option>Zen - 1 790€</option>
             <option>Je ne sais pas encore</option>
           </select>
         </div>
         <button type="submit" class="btn btn--primary btn--full btn--big">
           Je commence ma formation
         </button>
-        <p class="cta__legal">En cliquant, tu acceptes d'être recontacté(e). Aucun engagement.</p>
+        <p class="form__error" hidden>Une erreur est survenue lors de l'envoi. Réessaie dans un instant ou appelle-nous.</p>
+        <p class="cta__legal">En cliquant, tu acceptes d'être recontacté(e). Aucun engagement. <a href="mentions-legales.html#confidentialite">Politique de confidentialité</a>.</p>
+        <div class="form__success" hidden>
+          <h3>Inscription reçue, merci !</h3>
+          <p>On te rappelle sous 24h pour planifier ta première leçon et t'envoyer tes accès au code.</p>
+        </div>
       </form>
     </div>
   </section>
@@ -466,7 +471,7 @@
     <div class="footer__top">
       <div class="footer__brand">
         <p class="footer__logo"><span>▸</span> Drive<em>Academy</em></p>
-        <p>L'auto-école nouvelle génération.<br />Agrément E 15 069 0001 0.</p>
+        <p>L'auto-école nouvelle génération à Vannes.<br />Agrément n° E 00 056 0000 0 (fictif).</p>
         <div class="footer__social">
           <a href="#">Instagram</a>
           <a href="#">TikTok</a>
@@ -475,29 +480,29 @@
       </div>
       <nav class="footer__nav">
         <strong>Formations</strong>
-        <a href="#">Permis B</a>
-        <a href="#">Conduite accompagnée</a>
-        <a href="#">Boîte auto</a>
-        <a href="#">Stage code</a>
+        <a href="#formations">Permis B</a>
+        <a href="#formations">Conduite accompagnée</a>
+        <a href="#formations">Boîte auto</a>
+        <a href="#formations">Stage code</a>
       </nav>
       <nav class="footer__nav">
         <strong>Infos</strong>
-        <a href="#">Tarifs</a>
-        <a href="#">CPF</a>
-        <a href="#">Permis à 1€/jour</a>
-        <a href="#">FAQ</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#faq">CPF</a>
+        <a href="#tarifs">Permis à 1€/jour</a>
+        <a href="#faq">FAQ</a>
       </nav>
       <nav class="footer__nav">
         <strong>Contact</strong>
-        <a href="#">22 rue de la République, Lyon</a>
-        <a href="#">04 78 XX XX XX</a>
-        <a href="#">contact@driveacademy.fr</a>
-        <a href="#">Lun–Sam : 8h–20h</a>
+        <a>Rue Thiers, 56000 Vannes</a>
+        <a href="tel:0261914156">02 61 91 41 56</a>
+        <a href="mailto:contact@driveacademy.fr">contact@driveacademy.fr</a>
+        <a>Lun-Sam : 8h-20h</a>
       </nav>
     </div>
     <div class="footer__bottom">
-      <p>© 2025 Drive Academy — SIRET 123 456 789 00012</p>
-      <p>Mentions légales · CGV · Politique de confidentialité</p>
+      <p>© 2025 Drive Academy · SIRET 000 000 000 00000</p>
+      <p><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#confidentialite">Politique de confidentialité</a></p>
     </div>
   </footer>
 

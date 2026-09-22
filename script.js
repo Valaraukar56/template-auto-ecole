@@ -17,16 +17,36 @@ document.querySelectorAll('.form-card, .step, .price-card, .member, .testi, .faq
   io.observe(el);
 });
 
-document.querySelector('.cta__form')?.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const btn = e.target.querySelector('button[type="submit"]');
-  const original = btn.textContent;
-  btn.textContent = '✓ Inscription reçue — on te rappelle sous 24h';
-  btn.disabled = true;
-  setTimeout(() => { btn.textContent = original; btn.disabled = false; e.target.reset(); }, 3500);
-});
+// Formulaire d'inscription : envoi vers Formspree sans rechargement de page
+const ctaForm = document.querySelector('.cta__form');
+if (ctaForm) {
+  ctaForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = ctaForm.querySelector('button[type="submit"]');
+    const error = ctaForm.querySelector('.form__error');
+    const success = ctaForm.querySelector('.form__success');
+    const original = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Envoi en cours...';
+    error.hidden = true;
+    try {
+      const res = await fetch(ctaForm.action, {
+        method: 'POST',
+        body: new FormData(ctaForm),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      Array.from(ctaForm.children).forEach(el => { el.hidden = (el !== success); });
+      ctaForm.reset();
+    } catch (err) {
+      error.hidden = false;
+      btn.disabled = false;
+      btn.textContent = original;
+    }
+  });
+}
 
-// FAQ — ferme les autres quand on en ouvre un
+// FAQ : ferme les autres quand on en ouvre un
 document.querySelectorAll('.faq-item').forEach(item => {
   item.addEventListener('toggle', () => {
     if (item.open) {
